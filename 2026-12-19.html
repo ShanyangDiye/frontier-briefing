@@ -54,11 +54,11 @@ footer{max-width:920px;margin:34px auto 0;padding:14px 16px 0;border-top:1px sol
   <div class="hero-inner">
     <div class="kicker">FRONTIER BRIEFING</div>
     <h1>多领域前沿资讯简报</h1>
-    <div class="sub">2026-12-19 星期六 · 第 28 期（补发）</div>
+    <div class="sub">2026-12-19 星期六 · 第 28 期（补发 · 回补完成版）</div>
     <div class="meta">
       <b>数据覆盖窗口：</b>北京时间 2026-12-18 09:00 至 12-19 09:00<br>
-      <b>本期口径说明：</b><span class="warn">本期并入的公告批次（北京 12-19 09:00 公告，submittedDate UTC 12-17 19:00 后~12-18 19:00）尚未进入 arXiv 检索索引</span>——多轮探测（API 区间查询、列表页）均确认索引中无该批条目，与第 24 期同款同步延迟。<b>该批次落库后将随第 30 期回补收录并标注。</b>周六新闻窗口经核查无可核实条目，如实记 0。<br>
-      <b>关注方向：</b>① 里德堡原子 ② 拓扑材料 ③ 射频前端 ④ 雷达 ｜ <b>本期收录：</b>0 条 ｜ <b>生成时间：</b>2026-12-21（Asia/Shanghai）
+      <b>本期口径说明：</b>并入窗口终点批次（北京 12-19 09:00 公告，submittedDate UTC 12-17 19:00 后~12-18 19:00）——<span class="warn">该批次曾因索引延迟未落库，现已落库并回补完成（9 篇论文）</span>。新闻层检索遭持续 429 限流，0 条如实。<br>
+      <b>关注方向：</b>① 里德堡原子 ② 拓扑材料 ③ 射频前端 ④ 雷达 ｜ <b>本期收录：</b>9 条（论文 9）｜ <b>生成时间：</b>2026-12-21（Asia/Shanghai）
     </div>
   </div>
 </header>
@@ -80,34 +80,98 @@ footer{max-width:920px;margin:34px auto 0;padding:14px 16px 0;border-top:1px sol
 
 <main>
 
+<!-- ============ 里德堡原子 ============ -->
 <section class="domain" data-key="rydberg" style="--accent:#7c3aed">
   <h2>里德堡原子 <span class="en">Rydberg Atoms</span></h2>
-  <p class="dsub">本期窗口内无条目（公告批次未落库）</p>
-  <div class="empty">公告批次（submittedDate UTC 12-17 19:00 后~12-18 19:00）未进入检索索引（API 区间查询 totalResults=0）；周五新闻窗口经 phys.org 标签页核查无可核实条目。批次落库后随第 30 期回补。</div>
+  <p class="dsub">本期窗口内无里德堡强相关论文（精确查询实测 0 篇）</p>
+  <div class="empty">窗口内 all:"Rydberg" 精确查询实测 0 篇（查询语法经同窗 eess.SP 16 篇命中验证有效）；"optical tweezers / neutral-atom" 兜底仅命中 1 篇量子纠错标度律论文（色码逻辑门错误率，非里德堡物理本体），不收；新闻层检索遭持续 429 限流，如实记 0。</div>
 </section>
 
+<!-- ============ 拓扑材料 ============ -->
 <section class="domain" data-key="topo" style="--accent:#0d9488">
   <h2>拓扑材料 <span class="en">Topological Materials</span></h2>
-  <p class="dsub">本期窗口内无条目（公告批次未落库）</p>
-  <div class="empty">公告批次未进入检索索引（7 组主题查询在该区间命中 0，数据源最新提交止于 UTC 12-17 17:51Z）；周五新闻窗口经 Phys.org RSS 逐条核对（覆盖 EST 12-17 09:40 → 12-20 14:00）无拓扑材料条目。</div>
+  <p class="dsub">本期 2 篇论文：结构光写入实空间 Chern 纹理、复合费米子零模与 FCI 拓扑</p>
+
+  <article class="item">
+    <div class="top"><span class="badge paper">论文</span><span class="chip">Floquet拓扑</span></div>
+    <h3><a href="https://arxiv.org/abs/2612.30524">Structured light writes real-space Chern textures in topological insulator films</a><span class="zh">结构光在拓扑绝缘体薄膜中逐点"写入"实空间 Chern 纹理</span></h3>
+    <p class="sum">Floquet 工程通常用空间均匀光照对材料拓扑做全局调控，本文证明<b>结构光可在超薄拓扑绝缘体薄膜中逐点"写入"并重构实空间 Chern 纹理</b>：对驱动带边反转的慢变、离共振光场，旋转对称性与时间平移对称性共同保证<b>局部 Floquet 拓扑只由局部光强和圆偏振度两个参量决定</b>——该结论在反频率（1/ω）展开的<b>任意阶</b>都成立，而非仅低阶微扰近似。由此建立从光束 Stokes 参量到实空间 Chern 数分布的直接逐点映射，可实现无共振加热的<b>空间图案化拓扑畴写入与擦除</b>，为可重构拓扑光子/电子器件提供方案。</p>
+    <p class="meta">arXiv:<a href="https://arxiv.org/abs/2612.30524">2612.30524</a> · Mohammad Shafiei et al. · v1 2026-12-18 · 公告 12-19 09:00 批次（回补）</p>
+  </article>
+
+  <article class="item">
+    <div class="top"><span class="badge paper">论文</span><span class="chip">分数陈理论</span></div>
+    <h3><a href="https://arxiv.org/abs/2612.29973">Composite Fermion Zero Modes and the Topology of Fractional Chern Insulators</a><span class="zh">复合费米子零模与分数量子 Chern 绝缘体的拓扑：任意 Chern 数的微观理论</span></h3>
+    <p class="sum">给出适用于<b>任意 Chern 数 C</b> 的 Bloch 带中复合费米子（CF）微观理论：长波极限下 CF 感受的标量势来自电子色散与"量子度规迹减 Berry 曲率"之差；当该势为常数（"椭圆极限"）时，导出 Jain 填充 ν=p/(2sp+1) 的 FCI 态的 <b>Atiyah–Singer 指数 Ind(d₊)=2sp(1−C)+1</b>，其正部经 Aharonov–Casher 核消没论证给出 CF 零模数目，<b>Laughlin 填充下零模唯一</b>——把零模计数与底层能带几何（度规/Berry 曲率）定量联系，为 FCI 稳定性判据提供拓扑指标理论工具。</p>
+    <p class="meta">arXiv:<a href="https://arxiv.org/abs/2612.29973">2612.29973</a> · Xiaodong Hu et al. · v1 2026-12-18 · 公告 12-19 09:00 批次（回补）</p>
+  </article>
 </section>
 
+<!-- ============ 射频前端 ============ -->
 <section class="domain" data-key="rf" style="--accent:#ea580c">
   <h2>射频前端 <span class="en">RF Front-End</span></h2>
-  <p class="dsub">本期窗口内无条目（公告批次未落库）</p>
-  <div class="empty">公告批次未进入检索索引；周五新闻窗口检索遭持续 429 限流、DuckDuckGo 直连超时、defense.gov 403，无可核实条目。窗口外候选已剔除：BAE 无源雷达开发（11-18）、Hidden Level $1 亿 OTA（7-30）、俄克拉何马大学 KaRVIR 双多普勒雷达（2025-10）等。</div>
+  <p class="dsub">本期 2 篇论文：可动阵列栅瓣抑制两阶段算法、海量阵列协方差估计 O(√M) 框架</p>
+
+  <article class="item">
+    <div class="top"><span class="badge paper">论文</span><span class="chip">相控阵栅瓣</span></div>
+    <h3><a href="https://arxiv.org/abs/2612.30199">Two-Stage Algorithm for Grating Lobe Mitigation with Movable Array Architecture</a><span class="zh">可动阵列架构下栅瓣抑制的两阶段算法</span></h3>
+    <p class="sum">稀疏阵列以更少阵元获得大孔径与窄波束，但阵元间距超过<b>半波长</b>时出现栅瓣：均匀稀疏阵中栅瓣方向与期望方向的导向矢量共线，常规数字波束赋形无法在保住主瓣的前提下抑制栅瓣。提出基于<b>可动子阵列架构</b>的两阶段抑制框架——第一阶段优化子阵列位置、打破空间周期性并最小化聚合旁瓣功率，第二阶段在此基础上做进一步置零处理——对<b>大孔径低成本相控阵（含雷达与通信阵面）</b>的栅瓣问题给出硬件-算法联合路线。</p>
+    <p class="meta">arXiv:<a href="https://arxiv.org/abs/2612.30199">2612.30199</a> · Hyunsoo Lee et al. · v1 2026-12-18 · 公告 12-19 09:00 批次（回补）</p>
+  </article>
+
+  <article class="item">
+    <div class="top"><span class="badge paper">论文</span><span class="chip">阵列估计理论</span></div>
+    <h3><a href="https://arxiv.org/abs/2612.29757">Massive-Scale Covariance Estimation for Array Processing</a><span class="zh">面向阵列处理的海量规模协方差估计：O(√M) 阵元恢复全部二阶统计</span></h3>
+    <p class="sum">针对海量级传感器阵列的协方差矩阵估计提出普适框架：在源信号互不相关的标准假设下，协方差矩阵每一元素都可视为 underlying 协方差核在"仅由阵元间滞后决定的位置"处的采样，该核位于一个已知线性子空间中——对多数阵列几何，可仅用 <b>P=O(√M) 个阵元产生的 O(M) 个滞后完成估计</b>（以平方根量级的阵元数恢复全部二阶统计）。方法<b>不依赖均匀间距或重复滞后、适用于任意阵列几何</b>，可直接用于大规模相控阵 DOA/波束赋形的前端协方差获取。</p>
+    <p class="meta">arXiv:<a href="https://arxiv.org/abs/2612.29757">2612.29757</a> · Lucia Torres et al. · v1 2026-12-17 · 公告 12-19 09:00 批次（回补）</p>
+  </article>
 </section>
 
+<!-- ============ 雷达 ============ -->
 <section class="domain" data-key="radar" style="--accent:#2563eb">
   <h2>雷达 <span class="en">Radar</span></h2>
-  <p class="dsub">本期窗口内无条目（公告批次未落库）</p>
-  <div class="empty">公告批次未进入检索索引；周五新闻窗口多组检索仅命中窗口外旧闻与第 27 期已收 MDA 印度合同（12-17 首发）的 12-18 转载稿，均不满足窗口与去重要求，如实记 0。</div>
+  <p class="dsub">本期 5 篇论文：4D 雷达语义蒸馏、跨模态点云 3D 检测评测、双基地测距墙体重建、ISAC 柔性连续孔径、近场 ISAC 无网格感知</p>
+
+  <article class="item">
+    <div class="top"><span class="badge paper">论文</span><span class="chip">4D雷达AI</span></div>
+    <h3><a href="https://arxiv.org/abs/2612.29900">ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency</a><span class="zh">ViRaD：以几何一致性从视觉基础模型学习 4D 雷达语义</span></h3>
+    <p class="sum">4D 雷达在恶劣天气与光照下具有稳健感知优势，但其点云稀疏、噪声大且标注稀缺：利用同步相机图像<b>仅在训练期提供稠密监督（推理时无需视觉）</b>，将视觉基础模型表征蒸馏到 4D 雷达逐点语义。先给出一个定量反直觉结论——<b>直接的点-像素蒸馏即使跨多个数据集扩展预训练，也无法超越从零训练</b>；据此引入<b>几何一致性约束</b>完成迁移，提升雷达-only 语义推断性能，面向雨雾夜间等雷达独立推理场景。</p>
+    <p class="meta">arXiv:<a href="https://arxiv.org/abs/2612.29900">2612.29900</a> · Samuel Harding et al. · v1 2026-12-18 · 公告 12-19 09:00 批次（回补）</p>
+  </article>
+
+  <article class="item">
+    <div class="top"><span class="badge paper">论文</span><span class="chip">跨模态评测</span></div>
+    <h3><a href="https://arxiv.org/abs/2612.30305">Revisiting Point Cloud Representations Across Heterogeneous Sensors</a><span class="zh">跨异构传感器点云表示的再审视：双目/ToF/LiDAR/3+1D 雷达四模态系统评测</span></h3>
+    <p class="sum">系统评测深度学习 3D 目标检测中<b>点云表示与基础学习算子在 4 种传感器模态</b>（双目立体相机、ToF、LiDAR、3+1D 雷达）上的表现差异：构建统一实验元架构，将模型设计与训练设置标准化，以剥离表示选择本身的影响——回答"哪一种设计在哪种模态上最优"，为消除跨传感器域差距的网络结构决策提供可操作指南，其中 <b>3+1D 雷达模态</b>的结论对车载成像雷达感知链路设计有直接参考价值。</p>
+    <p class="meta">arXiv:<a href="https://arxiv.org/abs/2612.30305">2612.30305</a> · Laurenz Reichardt et al. · v1 2026-12-18 · 公告 12-19 09:00 批次（回补）</p>
+  </article>
+
+  <article class="item">
+    <div class="top"><span class="badge paper">论文</span><span class="chip">穿墙成像</span></div>
+    <h3><a href="https://arxiv.org/abs/2612.30193">Geometry-Aware Curved Wall Reconstruction Using Cooperative Bistatic Range Measurements</a><span class="zh">利用协同双基地距离测量的几何感知弯曲墙体重建（EchoSpline）</span></h3>
+    <p class="sum">当车辆位置误差持续存在时，successive 双基地距离测量会指向同一面"偏移的墙"：提出 <b>EchoSpline</b>——从车辆上报位置与无序的反射距离列表重建弯曲墙体：先用跨历元的椭圆切线初始化三次样条，再交替进行路径分配与样条-车辆位置联合更新，把位置修正投影到可行圆盘后重拟合；建立<b>局部可辨识性条件</b>并定量刻画重拟合对试探二次型的下降量，在 <b>384 组仿真</b>场景上验证——适用于协同感知场景下的墙体/环境地图构建（穿墙或反射测距类雷达应用）。</p>
+    <p class="meta">arXiv:<a href="https://arxiv.org/abs/2612.30193">2612.30193</a> · Jaebok Lee · v1 2026-12-18 · 公告 12-19 09:00 批次（回补）</p>
+  </article>
+
+  <article class="item">
+    <div class="top"><span class="badge paper">论文</span><span class="chip">ISAC阵列</span></div>
+    <h3><a href="https://arxiv.org/abs/2612.30039">Flexible Continuous-Aperture Array for ISAC</a><span class="zh">面向 ISAC 的柔性连续孔径阵列：源电流与孔径形状联合优化</span></h3>
+    <p class="sum">面向下行通感一体化（ISAC）提出<b>柔性连续孔径阵列（FCAPA）</b>，对源电流分布与孔径形状做联合优化以平衡通信 SNR 与感知 SNR 两目标：对给定孔径形状，推导出最优收/发源电流分布及 SNR Pareto 边界的<b>闭式表达式</b>，并证明<b>接收孔径形状仅通过一个与发射设计无关的乘性增益影响感知 SNR——收发设计由此解耦</b>；整体问题用投影梯度法求解，为可重构/柔性阵面的通感性能折中给出理论边界。</p>
+    <p class="meta">arXiv:<a href="https://arxiv.org/abs/2612.30039">2612.30039</a> · Yuanshuo Gang et al. · v1 2026-12-18 · 公告 12-19 09:00 批次（回补）</p>
+  </article>
+
+  <article class="item">
+    <div class="top"><span class="badge paper">论文</span><span class="chip">近场ISAC</span></div>
+    <h3><a href="https://arxiv.org/abs/2612.29674">Living Off the Grid: Chebyshev Moment Lifting for Near-Field Communications and Sensing</a><span class="zh">跳出网格：近场通信与感知的 Chebyshev 矩提升（无网格框架）</span></h3>
+    <p class="sum">近场波前曲率使大孔径阵列能在<b>单一载波频率</b>上同时反演距离与到达角：但当多条传播路径叠加、且接收端只能看到天线信号的线性组合时，联合信道估计与空间感知变得困难。提出 <b>Chebyshev 矩提升——无网格（gridless）框架</b>，<b>无需预知路径数</b>即可恢复信道及其各条独立路径；核心技术是用局部 Chebyshev 展开逼近每个天线处的球面波响应——面向超大规模孔径近场 ISAC 的信道/感知联合反演。</p>
+    <p class="meta">arXiv:<a href="https://arxiv.org/abs/2612.29674">2612.29674</a> · Sajad Daei et al. · v1 2026-12-17 · 公告 12-19 09:00 批次（回补）</p>
+  </article>
 </section>
 
 </main>
 
 <footer>
-  多领域前沿资讯简报 · 第 28 期（2026-12-19，补发）｜ 数据来源：arXiv、期刊发表信息与公开新闻检索，条目均附原文链接 ｜ 由 ZCode 在对话中按需生成<br>
+  多领域前沿资讯简报 · 第 28 期（2026-12-19，补发·回补完成版）｜ 数据来源：arXiv、期刊发表信息与公开新闻检索，条目均附原文链接 ｜ 由 ZCode 在对话中按需生成<br>
   <a href="index.html">返回索引</a> ｜ <a href="2026-12-18.html">上一期（第 27 期）</a>
 </footer>
 
